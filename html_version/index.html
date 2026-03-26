@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ottawa Barbershop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-900 text-slate-100">
+
+<!-- Placeholder to prevent shift when fixed navbar is active -->
+<div class='h-20 bg-slate-900'></div>
+
+<!-- Navbar -->
+<nav id="navbar" class="fixed top-0 nav flex w-full items-center justify-between text-neutral-300 h-20 px-4 bg-slate-900 z-40">
+    <a href="index.html">
+        <img src="images/logo.png" class="px-2 w-44" alt="AVT Barbershop">
+    </a>
+    <ul class="md:flex absolute items-center left-1/2 -translate-x-1/2 gap-8 text-xl hidden">
+        <a href="services.html" class="hover:text-yellow-500 transition-colors">Services</a>
+        <a href="about.html" class="hover:text-yellow-500 transition-colors">About</a>
+        <a href="team.html" class="hover:text-yellow-500 transition-colors">Our Team</a>
+        <a href="contact.html" class="hover:text-yellow-500 transition-colors">Contact</a>
+    </ul>
+    <button id="hamburger-btn" class="relative hb w-8 h-8 md:hidden">
+        <div class="hb1 bg-neutral-300"></div><div class="hb2 bg-neutral-300"></div><div class="hb3 bg-neutral-300"></div>
+    </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="fixed top-20 left-0 w-full h-[calc(100vh-80px)] bg-slate-900 z-30 hidden flex-col items-center justify-center gap-8 text-2xl text-neutral-300">
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="team.html">Our Team</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<!-- Main Content -->
+<div class="relative">
+    <!-- Video Banner -->
+    <div class='relative px-4 h-[75vh] bg-neutral-900 flex flex-col gap-4 justify-center items-center'>
+        <h2 class='z-20 text-neutral-300 text-3xl text-center md:text-5xl font-bold max-w-2xl'>Looking Your Best Never Goes Out of Style.</h2>
+        <a href='contact.html' class='bg-slate-800 border border-slate-700 nav z-20 hover:bg-yellow-600 transition-colors text-neutral-300 text-xl px-6 py-3 font-bold block rounded-sm'>Book Now</a>
+        <video class='absolute opacity-40 top-0 left-0 w-full h-full object-cover' src="videos/barbervid.mp4" muted loop autoplay playsinline></video>
+    </div>
+
+    <!-- Header -->
+    <h2 class="text-center py-10 text-5xl md:text-6xl text-yellow-500 font-bold">Ottawa Barbershop</h2>
+    <p class="italic text-center text-xl text-neutral-300">We provide the freshest cuts in the city.</p>
+    
+    <!-- Fake Carousel / Gallery -->
+    <section class="py-12 px-4 max-w-7xl mx-auto">
+        <div class="flex overflow-x-auto gap-4 snap-x pb-4 style-scrollbar">
+            <img src='https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1' class="snap-center w-full md:w-1/3 h-64 md:h-80 object-cover rounded shadow flex-shrink-0">
+            <img src='https://images.pexels.com/photos/1319459/pexels-photo-1319459.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1' class="snap-center w-full md:w-1/3 h-64 md:h-80 object-cover rounded shadow flex-shrink-0">
+            <img src='https://images.pexels.com/photos/1453005/pexels-photo-1453005.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1' class="snap-center w-full md:w-1/3 h-64 md:h-80 object-cover rounded shadow flex-shrink-0">
+            <img src='https://images.pexels.com/photos/4969838/pexels-photo-4969838.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1' class="snap-center w-full md:w-1/3 h-64 md:h-80 object-cover rounded shadow flex-shrink-0">
+        </div>
+    </section>
+
+    <!-- About Snippet -->
+    <section class="py-12 gap-8 flex flex-col md:flex-row justify-center items-center relative text-slate-100 max-w-6xl mx-auto">
+        <h2 class="text-9xl hidden lg:block absolute top-52 -left-48 text-yellow-500 rotate-90 opacity-20">About Us</h2>
+        <div class="flex flex-col gap-4 px-4 md:w-1/2">
+            <p class="text-4xl text-yellow-500">Who We are</p>
+            <p class="italic text-neutral-400">Ottawa | Since 2023</p>
+            <p class="text-lg leading-relaxed text-neutral-300">
+                Your go-to destination for top-notch grooming and hairstyling services in the heart of Ottawa. Established with a passion for the art of barbering and a commitment to our community, we are dedicated to providing you with an exceptional grooming experience that leaves you looking and feeling your best.
+            </p>
+            <p class="text-lg leading-relaxed text-neutral-300">
+                Founded in 2023, AVT Barbershop was born out of a lifelong dream and dedication to the craft of barbering. AVT, our founder and master barber, envisioned a place where everyone could experience the timeless art of grooming in a comfortable and welcoming environment.
+            </p>
+            <a href="about.html" class="mt-4 text-yellow-500 hover:text-yellow-400 underline font-semibold">Read our full story...</a>
+        </div>
+        <img class="w-full md:w-2/5 grayscale object-cover rounded shadow-lg max-h-96" src='https://images.pexels.com/photos/1895701/pexels-photo-1895701.jpeg'>
+    </section>
+
+    <!-- Services Section -->
+    <div class="w-full bg-slate-800 bg-opacity-30 mt-12 py-16">
+        <section class="max-w-6xl pb-4 px-4 flex flex-col md:flex-row mx-auto justify-center items-start gap-12">
+            
+            <!-- Barber Services -->
+            <div class="w-full md:w-1/2">
+                <h2 class="text-center text-3xl py-4 text-yellow-500 border-b border-slate-700 mb-6 pb-4">Barber Services</h2>
+                <div class="flex flex-col gap-6">
+                    <div class="text-left">
+                        <div class="flex items-end mb-2">
+                            <h3 class="font-bold min-w-fit text-xl">Signature Cut & Style</h3>
+                            <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                            <p class="text-yellow-500 font-bold">$45.00+</p>
+                        </div>
+                        <p class="text-neutral-400 text-sm">First visit or has it been longer than 5 weeks? Please book this service!</p>
+                    </div>
+                    
+                    <div class="text-left">
+                        <div class="flex items-end mb-2">
+                            <h3 class="font-bold min-w-fit text-xl">Maintenance Cut</h3>
+                            <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                            <p class="text-yellow-500 font-bold">$35.00+</p>
+                        </div>
+                        <p class="text-neutral-400 text-sm">30 min service with just the basics. For those visiting every 5 weeks or less</p>
+                    </div>
+                    
+                    <div class="text-left">
+                        <div class="flex items-end mb-2">
+                            <h3 class="font-bold min-w-fit text-xl">Barber Cut - 13 & Under</h3>
+                            <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                            <p class="text-yellow-500 font-bold">$31.00+</p>
+                        </div>
+                        <p class="text-neutral-400 text-sm">Barber style haircuts (clipper and short scissor cuts)</p>
+                    </div>
+
+                    <a href="services.html" class="block text-center mt-6 py-2 px-4 border border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-slate-900 transition-colors rounded">View All Services</a>
+                </div>
+            </div>
+
+            <!-- Salon Services -->
+            <div class="w-full md:w-1/2">
+                <h2 class="text-center text-3xl py-4 text-yellow-500 border-b border-slate-700 mb-6 pb-4">Salon Services</h2>
+                <div class="flex flex-col gap-6">
+                    <div class="text-left">
+                        <div class="flex items-end mb-2">
+                            <h3 class="font-bold min-w-fit text-xl">Wash, Cut & Style</h3>
+                            <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                            <p class="text-yellow-500 font-bold">$50.00+</p>
+                        </div>
+                        <p class="text-neutral-400 text-sm">Longer style haircuts with blowdry and styling.</p>
+                    </div>
+                    
+                    <div class="text-left">
+                        <div class="flex items-end mb-2">
+                            <h3 class="font-bold min-w-fit text-xl">Salon Cut - 13 & Under</h3>
+                            <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                            <p class="text-yellow-500 font-bold">$31.00+</p>
+                        </div>
+                        <p class="text-neutral-400 text-sm">Longer style haircuts with quick blowdry and styling.</p>
+                    </div>
+                    
+                    <div class="text-left">
+                        <div class="flex items-end mb-2">
+                            <h3 class="font-bold min-w-fit text-xl">Shampoo & Blowdry</h3>
+                            <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                            <p class="text-yellow-500 font-bold">$40.00+</p>
+                        </div>
+                    </div>
+
+                    <a href="services.html" class="block text-center mt-6 py-2 px-4 border border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-slate-900 transition-colors rounded">View All Services</a>
+                </div>
+            </div>
+
+        </section>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class='bg-slate-900 relative p-8 nav text-neutral-300 flex flex-col md:flex-row items-center justify-evenly gap-8 border-t border-slate-700 mt-0'>
+    <ul class='flex gap-2 flex-col items-center justify-center text-sm'>
+        <img class='w-40 mb-4' src='images/logo.png' alt="Logo">
+        <a href='index.html' class="hover:text-yellow-500">Home</a>
+        <a href='contact.html' class="hover:text-yellow-500">Contact Us</a>
+        <a href='about.html' class="hover:text-yellow-500">About Us</a>
+        <a href='team.html' class="hover:text-yellow-500">View Our Team</a>
+        <a href='services.html' class="hover:text-yellow-500">View Our Services</a>
+    </ul>
+    <ul class='flex gap-6 flex-row items-center justify-center opacity-70'>
+        <img class='w-8 hover:opacity-100 cursor-pointer transition-opacity' src='https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Facebook_colored_svg_copy-512.png'>
+        <img class='w-8 hover:opacity-100 cursor-pointer transition-opacity' src='https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Instagram_colored_svg_1-512.png'>
+        <img class='w-8 hover:opacity-100 cursor-pointer transition-opacity' src='https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Twitter3_colored_svg-512.png'>
+    </ul>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
