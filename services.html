@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Ottawa Barbershop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-900 text-slate-100">
+
+<!-- Placeholder to prevent shift when fixed navbar is active -->
+<div class='h-20 bg-slate-900'></div>
+
+<!-- Navbar -->
+<nav id="navbar" class="fixed top-0 nav flex w-full items-center justify-between text-neutral-300 h-20 px-4 bg-slate-900 z-40">
+    <a href="index.html">
+        <img src="images/logo.png" class="px-2 w-44" alt="AVT Barbershop">
+    </a>
+    <ul class="md:flex absolute items-center left-1/2 -translate-x-1/2 gap-8 text-xl hidden">
+        <a href="services.html" class="hover:text-yellow-500 transition-colors">Services</a>
+        <a href="about.html" class="hover:text-yellow-500 transition-colors">About</a>
+        <a href="team.html" class="hover:text-yellow-500 transition-colors">Our Team</a>
+        <a href="contact.html" class="hover:text-yellow-500 transition-colors">Contact</a>
+    </ul>
+    <button id="hamburger-btn" class="relative hb w-8 h-8 md:hidden">
+        <div class="hb1 bg-neutral-300"></div><div class="hb2 bg-neutral-300"></div><div class="hb3 bg-neutral-300"></div>
+    </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="fixed top-20 left-0 w-full h-[calc(100vh-80px)] bg-slate-900 z-30 hidden flex-col items-center justify-center gap-8 text-2xl text-neutral-300">
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="team.html">Our Team</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<!-- Main Content -->
+<div class='min-h-screen'>
+    <div class='relative'>
+        <img class='brightness-75 grayscale object-cover h-[40vh] object-left-bottom w-full' src='https://lella.qodeinteractive.com/wp-content/uploads/2019/08/title-area-img-3.jpg'>
+        <h2 class="absolute h-full top-0 flex items-center left-1/2 -translate-x-1/2 text-center py-4 text-6xl text-yellow-500">Our Services</h2>
+    </div>
+
+    <!-- Services Section -->
+    <section class="max-w-6xl flex flex-col md:flex-row mx-auto justify-center items-start gap-12 px-4 pb-12 mt-12 mb-12">
+        <!-- Barber Services -->
+        <div class="w-full md:w-1/2">
+            <h2 class="text-center text-4xl py-4 text-yellow-500 border-b border-slate-700 mb-8 pb-4">Barber Services</h2>
+            <div class="flex flex-col gap-6">
+                <!-- Service 1 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Signature Cut & Style</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$45.00+</p>
+                    </div>
+                    <p class="text-neutral-400 text-sm">First visit or has it been longer than 5 weeks? Please book this service!</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Maintenance Cut</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$35.00+</p>
+                    </div>
+                    <p class="text-neutral-400 text-sm">30 min service with just the basics. For those visiting every 5 weeks or less</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Barber Cut - 13 & Under</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$31.00+</p>
+                    </div>
+                    <p class="text-neutral-400 text-sm">Barber style haircuts (clipper and short scissor cuts)</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Advanced Fade/Design</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$65.00+</p>
+                    </div>
+                    <p class="text-neutral-400 text-sm">$1/min</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Beard Trim</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$22.00+</p>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Scalp Treatment</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$22.00+</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Salon Services -->
+        <div class="w-full md:w-1/2">
+            <h2 class="text-center text-4xl py-4 text-yellow-500 border-b border-slate-700 mb-8 pb-4">Salon Services</h2>
+            <div class="flex flex-col gap-6">
+                <!-- Service 1 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Wash, Cut & Style</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$50.00+</p>
+                    </div>
+                    <p class="text-neutral-400 text-sm">Longer style haircuts with blowdry and styling.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Salon Cut - 13 & Under</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$31.00+</p>
+                    </div>
+                    <p class="text-neutral-400 text-sm">Longer style haircuts with quick blowdry and styling.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Bang Trim</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$22.00+</p>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Shampoo & Blowdry</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$40.00+</p>
+                    </div>
+                    <p class="text-neutral-400 text-sm">$1/min</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Wash, Cut & Style - Curly Hair</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$60.00+</p>
+                    </div>
+                    <p class="text-neutral-400 text-sm">If your name is Eva this haircut is 100% free.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="text-left">
+                    <div class="flex items-end mb-2">
+                        <h3 class="font-bold min-w-fit text-xl">Dry Cut - Curly Hair</h3>
+                        <div class="h-px w-full mx-4 mb-2 bg-slate-600"></div>
+                        <p class="text-yellow-500 font-bold">$50.00+</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- Footer -->
+<footer class='bg-slate-900 relative p-8 nav text-neutral-300 flex flex-col md:flex-row items-center justify-evenly gap-8 border-t border-slate-700 mt-0'>
+    <ul class='flex gap-2 flex-col items-center justify-center text-sm'>
+        <img class='w-40 mb-4' src='images/logo.png' alt="Logo">
+        <a href='index.html' class="hover:text-yellow-500">Home</a>
+        <a href='contact.html' class="hover:text-yellow-500">Contact Us</a>
+        <a href='about.html' class="hover:text-yellow-500">About Us</a>
+        <a href='team.html' class="hover:text-yellow-500">View Our Team</a>
+        <a href='services.html' class="hover:text-yellow-500">View Our Services</a>
+    </ul>
+    <ul class='flex gap-6 flex-row items-center justify-center opacity-70'>
+        <img class='w-8 hover:opacity-100 cursor-pointer transition-opacity' src='https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Facebook_colored_svg_copy-512.png'>
+        <img class='w-8 hover:opacity-100 cursor-pointer transition-opacity' src='https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Instagram_colored_svg_1-512.png'>
+        <img class='w-8 hover:opacity-100 cursor-pointer transition-opacity' src='https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Twitter3_colored_svg-512.png'>
+    </ul>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
